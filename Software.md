@@ -1,1 +1,1 @@
---
+È il file .ino compilato con Arduino IDE.
