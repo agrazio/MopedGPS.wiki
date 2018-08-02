@@ -1,7 +1,7 @@
 Il progetto è basato sul microprocessore ATMEGA 328, lo stesso di Arduino, ma in configurazione standalone: in questo modo si è ridotto al minimo lo spazio necessario, i componenti utilizzati, il costo e i consumi di corrente.
 Gli unici componenti sono un 7805 come regolatore di tensione, un quarzo da 16 Mhz e le necessarie resistenze e condensatori.
 
-# File
+## File
 * BOM.xlsx: lista dei componenti utilizzati nel circuito
 * Circuit_Diagram.pdf: schema di collegamento
 * Schematic.schdoc: file Altium del circuito
