@@ -5,6 +5,7 @@ Gli unici componenti sono un 7805 come regolatore di tensione, un quarzo da 16 M
 ![Circuito](https://github.com/agrazio/MopedGPS/blob/master/Hardware/_img/circuit_diagram_img.JPG)
 
 ## PCB
+![PCB](https://github.com/agrazio/MopedGPS/blob/master/Hardware/_img/pcb_img.JPG)
 
 
 ## Componenti hardware
