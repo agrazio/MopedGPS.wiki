@@ -1,8 +1,11 @@
 Il progetto è basato sul microprocessore ATMEGA 328, lo stesso di Arduino, ma in configurazione standalone: in questo modo si è ridotto al minimo lo spazio necessario, i componenti utilizzati, il costo e i consumi di corrente.
 Gli unici componenti sono un 7805 come regolatore di tensione, un quarzo da 16 Mhz e le necessarie resistenze e condensatori.
 
-## Programmare il micro
-Per riprogrammare il micro (con bootloader già caricato), è necessario utilizzare il pin RST e i due pin RX e TX utilizzati altrimenti dal modulo GPS.
+## Circuito
+![Circuito](https://github.com/agrazio/MopedGPS/blob/master/Hardware/_img/circuit_diagram_img.JPG)
+
+## PCB
+
 
 ## Componenti hardware
 * Display: 0.96 Inch 4Pin IIC I2C Oled
@@ -10,3 +13,7 @@ Per riprogrammare il micro (con bootloader già caricato), è necessario utilizz
 * GPS: VK2828 TTL Ublox
 * LED: anello da 12 LED RGB WS2812 con driver integrato, comandabili quindi con un solo pin.
 * Temperatura: sensore DS18B20
+
+## Programmare il micro
+Per riprogrammare il micro (con bootloader già caricato), è necessario utilizzare il pin RST e i due pin RX e TX utilizzati altrimenti dal modulo GPS.
+
