@@ -1,0 +1,1 @@
+Racchiude i componenti utilizzati, lo schema elettrico e di produzione del PCB.
