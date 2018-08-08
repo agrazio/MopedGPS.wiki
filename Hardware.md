@@ -2,10 +2,10 @@ Il progetto è basato sul microprocessore ATMEGA 328, lo stesso di Arduino, ma i
 Gli unici componenti sono un 7805 come regolatore di tensione, un quarzo da 16 Mhz e le necessarie resistenze e condensatori.
 
 ## File
-* BOM.xlsx: lista dei componenti utilizzati nel circuito
-* Circuit_Diagram.pdf: schema di collegamento
-* Schematic.schdoc: file Altium del circuito
-* Gerber_PCB.zip: file gerber per la produzione del PCB
+* **BOM.xlsx**: lista dei componenti utilizzati nel circuito
+* **Circuit_Diagram.pdf**: schema di collegamento
+* **Schematic.schdoc**: file Altium del circuito
+* **Gerber_PCB.zip**: file gerber per la produzione del PCB
 
 ## Circuito
 ![Circuito](https://github.com/agrazio/MopedGPS/blob/master/Hardware/_img/circuit_diagram_img.JPG)
