@@ -5,7 +5,7 @@
 * [Adafruit_Neopixel](https://github.com/adafruit/Adafruit_NeoPixel): controllo LED
 
 ## Schermata
-1. Principale: riassume velocità, temperatura e include un cronometro.
-2. Navigazione: mostra i dati del GPS, latitudine, longitudine e altitudine.
-3. Record di velocità.
-4. Setup: azzera i record, cambia tra ora legale e ora solare (dato che prende l'ora UTC dal GPS), accende e spegne i led. È importante inoltre la funzione per settare la velocità massima del mezzo: permette di regolare di conseguenza la sensibilità dell'anello led.
+1. **Principale**: riassume velocità, temperatura e include un cronometro.
+2. **Navigazione**: mostra i dati del GPS, latitudine, longitudine e altitudine.
+3. **Record di velocità**.
+4. **Setup**: azzera i record, cambia tra ora legale e ora solare (dato che prende l'ora UTC dal GPS), accende e spegne i led. È importante inoltre la funzione per settare la velocità massima del mezzo: permette di regolare di conseguenza la sensibilità dell'anello led.
