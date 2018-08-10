@@ -15,11 +15,11 @@ Gli unici componenti sono un 7805 come regolatore di tensione, un quarzo da 16 M
 
 
 ## Componenti hardware
-* Display: 0.96 Inch 4Pin IIC I2C Oled
-* Pulsante rotativo: KY-040, modulo con resistenze incluse
-* GPS: VK2828 TTL Ublox
-* LED: anello da 12 LED RGB WS2812 con driver integrato, comandabili con un solo ipn
-* Temperatura: sensore DS18B20
+* **Display**: 0.96 Inch 4Pin IIC I2C Oled
+* **Pulsante rotativo**: KY-040, modulo con resistenze incluse
+* **GPS**: VK2828 TTL Ublox
+* **LED**: anello da 12 LED RGB WS2812 con driver integrato, comandabili con un solo ipn
+* **Temperatura**: sensore DS18B20
 
 ## Programmare il micro
 Per riprogrammare il micro (con bootloader già caricato), è necessario utilizzare il pin RST e i due pin RX e TX utilizzati altrimenti dal modulo GPS.
