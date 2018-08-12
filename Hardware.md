@@ -13,6 +13,14 @@ Gli unici componenti sono un 7805 come regolatore di tensione, un quarzo da 16 M
 ## PCB
 ![PCB](https://github.com/agrazio/MopedGPS/blob/master/Hardware/_img/pcb_img.JPG)
 
+## Collegamenti PIN
+In ordine:
+* **TEMP**: VCC, GND, DATA
+* **LED**: DATA, VCC, GND
+* **ROTARY**: SW, DT, CLK, VCC, GND
+* **DISPLAY**: SDA, SCL, VCC, GND
+* **GPS**: VCC, GND, TX, RX
+* **PWR**: -, +
 
 ## Componenti hardware
 * **Display**: 0.96 Inch 4Pin IIC I2C Oled
