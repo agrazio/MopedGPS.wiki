@@ -15,7 +15,14 @@ Il file _tappo.stl_ rappresenta appunto il modello 3D realizzato prendendo le mi
 Il resto dell'hardware (circuito, cavi di collegamento, batteria, GPS) trova posto all'interno del faro, con un buco per l'uscita della sonda di misurazione della temperatura.
 
 **PROBLEMI NOTI**
-* **Il file non è stato ancora stampato e provato**
+* **Il file _tappo.stl_ non è stato ancora stampato e provato**
 * **Le misure si riferiscono agli esatti modelli di display e anello LED: marchi e/o versioni diverse potrebbero non coincidire**
 * **Nessuna impermeabilità**
 * **Ospitando i componenti vicino ad un motore, all'interno di un faro, potrebbero esserci interferenze e disturbi elettrici dannosi per il microprocessore**
+
+## Installazione in scatola di derivazione
+La seconda possibilità, indipendente da un eventuale faro, è quella di inserire il progetto in una scatola di derivazione elettrica da esterno.
+
+![Scatola](https://github.com/agrazio/MopedGPS/blob/master/Case/_img/scatola.JPG)
+
+Anche in questo caso sarà necessario fissare display e anello LED: la parte manuale (e di precisione) è quella di creare i fori per i led, per il display e per i punti di ancoraggio. Per facilitare il lavoro si può usare una maschera che, stampata in dimensioni 1:1, si può sovrapporre alla plastica da forare.
