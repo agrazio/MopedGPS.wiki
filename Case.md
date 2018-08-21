@@ -26,3 +26,5 @@ La seconda possibilità, indipendente da un eventuale faro, è quella di inserir
 ![Scatola](https://github.com/agrazio/MopedGPS/blob/master/Case/_img/scatola.JPG)
 
 Anche in questo caso sarà necessario fissare display e anello LED: la parte manuale (e di precisione) è quella di creare i fori per i led, per il display e per i punti di ancoraggio. Per facilitare il lavoro si può usare una maschera che, stampata in dimensioni 1:1, si può sovrapporre alla plastica da forare.
+
+![Maschera](https://github.com/agrazio/MopedGPS/blob/master/Case/_img/mask.JPG)
