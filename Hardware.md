@@ -8,10 +8,10 @@ Gli unici componenti sono un 7805 come regolatore di tensione, un quarzo da 16 M
 * **Gerber_PCB.zip**: file gerber per la produzione del PCB
 
 ## Circuito
-![Circuito](https://github.com/agrazio/MopedGPS/blob/master/Hardware/_img/circuit_diagram_img.JPG)
+![Circuito](https://github.com/agrazio/MopedGPS/blob/master/img/circuit_diagram_img.JPG)
 
 ## PCB
-![PCB](https://github.com/agrazio/MopedGPS/blob/master/Hardware/_img/pcb_img.JPG)
+![PCB](https://github.com/agrazio/MopedGPS/blob/master/img/pcb_img.JPG)
 
 ## Collegamenti PIN
 In ordine:
